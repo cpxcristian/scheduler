@@ -1,0 +1,173 @@
+/**
+ * Main sctructure
+ */
+
+.scheduler {
+	height: 500px;
+	background: #eee !important;
+	border: 1px solid #c7c7c7;
+}
+.scheduler * {
+	font-size: 1em;
+}
+#toolbarScheduler .backControl i,
+#toolbarScheduler .calendarControl i,
+#toolbarScheduler .nextControl i {
+	cursor: pointer;
+}
+#contentScheduler {
+	padding: 0!important;
+}
+#contentScheduler .tableHeader {
+	margin-right: 17px;
+	overflow: hidden;
+	border-bottom: 4px solid #ffffff;
+}
+#contentScheduler .tableBody {
+	height: 426px;
+	overflow-y: scroll;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    -ms-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+#contentScheduler .table {
+	position: relative;
+	margin-bottom: 0!important;
+	border-collapse: collapse;
+}
+#contentScheduler .table tbody {
+	overflow-y: scroll;
+}
+#contentScheduler .table td {
+	padding: 0!important;
+}
+#contentScheduler .table td .rowHeader {
+	border-right: 4px solid #ffffff;
+	border-bottom: 4px solid #ffffff;
+}
+#contentScheduler .table td .rowHeader:last-child {
+	border-bottom: none;
+}
+#contentScheduler .tableHeader .table {
+	margin: 0;
+}
+#contentScheduler .tableHeader .table th {
+	text-align: center;
+	font-weight: normal;
+}
+#contentScheduler .rowHeader {
+	display: table;
+	width: 100%;
+}
+#contentScheduler .rowHeader span {
+	display: table-cell;
+	vertical-align: middle;
+}
+#contentScheduler * {
+	-webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+#contentScheduler .rowAppointments .column .cell {
+	border-right: 4px solid #ffffff;
+}
+.scheduler-day #contentScheduler .rowAppointments .column .cell {
+	cursor: pointer;
+}
+#contentScheduler .table td:last-child .cell {
+	border-right: none;
+}
+
+#contentScheduler .rowAppointments .column .cell:nth-child(4n) {
+	border-bottom: 4px solid #ffffff;
+}
+
+#contentScheduler .rowAppointments .column .cell:last-child {
+	border-bottom: none;
+}
+
+#contentScheduler .rowHour {
+	text-align: center;
+}
+
+#contentScheduler .cellFocused {
+	background-color: #8A929C;
+}
+
+.calendarControl .ui-datepicker {
+	position: absolute;
+    z-index: 9999;
+}
+.index table thead {
+    height: auto;
+}
+
+/**
+ * Appointments
+ */
+#contentScheduler .appointment {
+	background-color: #8A929C;
+	cursor: hand;
+	border-radius: 12px;
+	opacity: 0.6;
+}
+.scheduler-day .appointment {
+	padding: 0 12px;
+	overflow: hidden;
+}
+.scheduler-day .appointment > span {
+	display: block;
+}
+.scheduler-week .appointment {
+	cursor: pointer;
+}
+.appointment .appointment-icon {
+	width: 20px;
+}
+.appointment .appointment-icon img {
+	width: 100%;
+}
+.appointment .icon-coffee {
+	position: absolute;
+	bottom: 5px;
+	right: 5px;
+}
+.appointment .icon-package {
+	position: absolute;
+	bottom: 5px;
+	right: 30px;
+}
+.scheduler-appointment, .scheduler-previous-appointment {
+	cursor: pointer;
+}
+
+/**
+ * Appointment lightbox
+ */
+.dialog .row {
+	margin: 8px 0;
+}
+.dialog .div100 > div {
+	margin: 0;
+	padding: 0;
+}
+.dialog .div100 > div:first-child {
+	line-height: 2;
+}
+.form-control {
+	width: 100%;
+}
+.dialog .div100 > div > input {
+	margin: 0;
+	height: 24px;
+}
+.ui-widget {
+    font-size: 0.9em;
+}
+
+.ui-widget-shadow {
+    opacity: 0.8;
+}

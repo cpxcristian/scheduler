@@ -1,0 +1,57 @@
+const appointments = [
+  {
+    id: 1,
+    description: "Junta",
+    subject: "Junta",
+    room: 1,
+    checked: false,
+    empresa_id: 1,
+    empresa: "Nombre empresa",
+    socio_id: 1,
+    socio: "Nombre socio",
+    start: new Date(2026, 5, 1, 10, 0, 0),
+    end: new Date(2026, 5, 1, 11, 0, 0),
+    appointmentType: 1,
+    background: "#7ABFC0",
+    coffee: 1,
+    paqueteria: 1,
+  },
+  {
+    id: 2,
+    description: "Junta",
+    subject: "Junta",
+    room: 1,
+    checked: false,
+    empresa_id: 1,
+    empresa: "Nombre empresa",
+    socio_id: 1,
+    socio: "Nombre socio",
+    start: new Date(2026, 5, 1, 11, 0, 0),
+    end: new Date(2026, 5, 1, 12, 0, 0),
+    appointmentType: 1,
+    background: "#7ABFC0",
+    coffee: 1,
+    paqueteria: 1,
+  },
+];
+
+const rooms = [
+  { id: 1, name: "Sala1", type: "Room", capacity: 20, comments: "", },
+  { id: 2, name: "Sala2", type: "Room", capacity: 20, comments: "", },
+  { id: 3, name: "Sala3", type: "Room", capacity: 20, comments: "", },
+  { id: 4, name: "Sala4", type: "Room", capacity: 20, comments: "", },
+];
+
+$("#scheduler").scheduler({
+  date: new Date(2026, 5, 1),
+  height: 600,
+  rowsHeight: 20,
+  columnsMinWidth: 120,
+  appointments: appointments,
+  resources: rooms,
+  view: 'day',
+  cellsInHour: 4,
+  startHour: 6,
+  endHour: 23,
+  dateFormat: 24,
+});
