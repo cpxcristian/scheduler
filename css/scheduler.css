@@ -3,12 +3,14 @@
  */
 
 .scheduler {
-	height: 500px;
 	background: #eee !important;
 	border: 1px solid #c7c7c7;
 }
 .scheduler * {
 	font-size: 1em;
+}
+#toolbarScheduler {
+	height: 5%
 }
 #toolbarScheduler .backControl i,
 #toolbarScheduler .calendarControl i,
@@ -16,22 +18,24 @@
 	cursor: pointer;
 }
 #contentScheduler {
+	height: 95%;
 	padding: 0!important;
 }
 #contentScheduler .tableHeader {
+	height: 10%;
 	margin-right: 17px;
 	overflow: hidden;
 	border-bottom: 4px solid #ffffff;
 }
 #contentScheduler .tableBody {
-	height: 426px;
+	height: 90%;
 	overflow-y: scroll;
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    user-select: none;
-    -ms-user-select: none;
-    -webkit-touch-callout: none;
-    -webkit-tap-highlight-color: rgba(0,0,0,0);
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	user-select: none;
+	-ms-user-select: none;
+	-webkit-touch-callout: none;
+	-webkit-tap-highlight-color: rgba(0,0,0,0);
 }
 #contentScheduler .table {
 	position: relative;
@@ -124,21 +128,17 @@
 .scheduler-week .appointment {
 	cursor: pointer;
 }
+.appointment-icon-section {
+	display: inline-flex;
+	width: 100%;
+	justify-content: flex-end;
+	gap: 6px;
+}
 .appointment .appointment-icon {
 	width: 20px;
 }
 .appointment .appointment-icon img {
 	width: 100%;
-}
-.appointment .icon-coffee {
-	position: absolute;
-	bottom: 5px;
-	right: 5px;
-}
-.appointment .icon-package {
-	position: absolute;
-	bottom: 5px;
-	right: 30px;
 }
 .scheduler-appointment, .scheduler-previous-appointment {
 	cursor: pointer;
